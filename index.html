@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>name</title>
+    <style>
+        img { max-width: 100%; height: auto; display: block; }
+        .headshot { width: 200px; height: auto; }
+        .project-image { width: 350px; height: auto; }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Dash Duxbury</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="images/headshot.jpg" alt="headshot" class="headshot">
+        <p>137 Sleepy Creek Dr, Athens, GA. (802) 373-3225. dad61175@uga.edu</p>
+        <p>I am interested in getting an internship.</p>
+        <hr>
+        <h2>Education</h2>
+        <dl>
+            <dt>University of Georgia</dt>
+            <dd>3.3</dd>
+            <dt>Bachelors of Science</dt>
+            <dd>May 2027</dd>
+        </dl>
+        <h2>Honors and Awards</h2>
+        <dl>
+            <dt>Presidential Volunteer Service Award</dt>
+            <dd>May 2022</dd>
+            <dt>Congressional Award</dt>
+            <dd>May 2022</dd>
+        </dl>
+        <h2>Skills</h2>
+        <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>C</li>
+            <li>C++</li>
+        </ul>
+        <h2>Leadership and Experience</h2>
+        <dl>
+            <dt><a href="https://www.americorps.gov/serve/americorps/americorps-nccc">AmeriCorps NCCC Assistant Team Leader</a></dt>
+            <dd>August 2021 - May 2022</dd>
+            <dt>Bagel Cafe and Deli</dt>
+            <dd>June 2022 - August 2025</dd>
+        </dl>
+    </section>
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div>
+                <h3>Pollen Guard</h3>
+                <img src="images/pollenguard.png" alt="An image of the Pollen Guard app" class="project-image">
+                <ul>
+                    <li>A data-driven decision support tool that helps automotive fleet operators optimize vehicle wash scheduling based on real-time air quality and pollen conditions</li>
+                    <li>Implemented Google Gemini api to generate user friendly explanations</li>
+                    <li>Added input validation and error handling to prevent invalid entries</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Group Chat Application</h3>
+                <img src="images/groupchat.jpg" alt="groupchat icons" class="project-image">
+                <ul>
+                    <li>Built a basic client-server chat application using TCP sockets</li>
+                    <li>Managed concurrent users using multithreading concepts</li>
+                    <li>Tested reliability under multiple simultaneous connections</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Movie Recomendation Analyzer</h3>
+                <img src="images/movie%20recs.jpeg" alt="movie recommendations" class="project-image">
+                <ul>
+                    <li>Analyzed a dataset of movie ratings to identify trends in user preferences</li>
+                    <li>Used Python libraries to clean and process data for analysis</li>
+                    <li>Implemented basic recommendation logic based on genre similarity and average ratings</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
