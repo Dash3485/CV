@@ -58,6 +58,11 @@ h2 {
 .projects-container > div {
     flex: 1;
     min-width: 300px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 2px solid #BA0C2F;
 }
 
 body {
@@ -92,6 +97,11 @@ form {
     display: flex;
     flex-direction: column;
     max-width: 500px;
+    margin: 0 auto;
+}
+
+#contact {
+    text-align: center;
 }
 
 form label {
